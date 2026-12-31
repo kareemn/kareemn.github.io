@@ -120,7 +120,7 @@
             <p>Offline dubbing lets you wait for a full sentence, re-read context, and spend seconds rendering audio. Live two-way conversation breaks immediately if you do that. Every hundred milliseconds of delay changes how people interrupt, pause, and trust each other.</p>
             <ul class="prose-list">
               <li><strong>End-to-end streaming latency budget:</strong> Chaining voice activity detection, streaming ASR, incremental machine translation, and voice-cloning speech synthesis requires overlapping computation at every stage rather than waiting for full-utterance boundaries.</li>
-              <li><strong>Cross-lingual reordering trade-offs:</strong> Languages with different word orders force a continuous trade-off between emitting early (risking mistranslation or revision flicker) and waiting for syntactic closure (adding conversational lag).</li>
+              <li><strong>Cross-lingual reordering &amp; conversational lag:</strong> Languages with different word orders force a continuous trade-off between emitting early (risking mistranslation or revision flicker) and waiting for syntactic closure (adding unnatural silence). We developed techniques for latency-aware filler generation (<a href="https://patents.google.com/patent/US12706082B2/en" target="_blank" rel="noopener">US 12,706,082</a>) and grammar parse-tree-based incremental speech correction (<a href="https://patents.google.com/patent/US20260377663A1/en" target="_blank" rel="noopener">US 2026/0377663 A1</a>) to keep live turns responsive without sacrificing accuracy.</li>
               <li><strong>Preserving speaker identity and prosody:</strong> Translation feels robotic when a generic voice speaks for everyone. Maintaining recognizable timbre, pacing, and emotional inflection across languages makes multi-speaker calls usable without constant speaker confusion.</li>
               <li><strong>Real-world telephony and acoustic conditions:</strong> Real phone calls and in-person wearable audio involve narrow-band codecs, echo, background noise, overlapping speech, and packet jitter—conditions where benchmark-only pipelines degrade sharply.</li>
               <li><strong>Full-stack product surfaces:</strong> Delivering the pipeline across live phone calls, voice messaging, browser meetings, and hands-free wearables (including Ray-Ban Meta glasses) meant aligning client audio capture, echo handling, and server GPU scheduling end to end.</li>
@@ -173,6 +173,20 @@
                 <div class="record-main">
                   <a href="https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/ezdubs/index.html" target="_blank" rel="noopener">Cisco completes EzDubs acquisition</a>
                   <span class="record-sub">Cisco Corporate Development · November 2025</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2026</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US12706082B2/en" target="_blank" rel="noopener">US 12,706,082 — Speech translation using latency based filler generation</a>
+                  <span class="record-sub">Kareem A. Nassar, Amrutavarsh Kinagi, Padmanabhan Krishnamurthy · EzDubs, Inc.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US App. · 2026</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US20260377663A1/en" target="_blank" rel="noopener">US 2026/0377663 A1 — Low latency speech translation using grammar parse tree based speech correction</a>
+                  <span class="record-sub">Kareem Aladdin Nassar, Amrutavarsh S. Kinagi, Padmanabhan Krishnamurthy · Cisco Technology, Inc.</span>
                 </div>
               </li>
               <li>
