@@ -136,7 +136,7 @@
             <div class="media-grid single">
               <div class="media-card">
                 <div class="video-frame">
-                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/bMo1Gg-ymD8" title="RL agent playing Pong with SAC rollouts" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/bMo1Gg-ymD8" title="RL agent playing Pong with SAC rollouts" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
                 <span class="media-label">SAC · Replay · Rollouts · PyTorch</span>
               </div>
@@ -152,24 +152,33 @@
             <h2>Playable worlds, game loops, and environment design</h2>
             <p>Games have always been one of the cleanest laboratories for agency, physics, feedback loops, and environment design—where state transitions, latency, and reward structure show up immediately. Alongside RL rollouts and agent sandboxes, I’ve built playable worlds and games directly:</p>
             <div class="card-grid">
-              <a class="card card-link" href="https://ourkidcraft.com/" target="_blank" rel="noopener">
-                <div class="card-media">
-                  <img src="/images/games/ourkidcraft-mall.jpg" width="1280" height="581" alt="OurKidCraft first-person 3D browser block world showing a sunlit mall with an elevator, Candy World shop, fountain, and interactive hotbar" loading="lazy" decoding="async">
+              <article class="card">
+                <div class="card-media card-video">
+                  <video controls muted loop playsinline preload="metadata" poster="/videos/ourkidcraft-demo-poster.jpg" aria-label="OurKidCraft first-person 3D browser block world gameplay clip">
+                    <source src="/videos/ourkidcraft-demo.mp4" type="video/mp4">
+                    Your browser does not support video.
+                  </video>
                 </div>
                 <span class="meta">2026 · Prompt-to-3D World · Browser</span>
                 <h3>OurKidCraft</h3>
                 <p>Private 3D block worlds generated from a single natural-language sentence and playable directly in the browser—exploring natural-language world generation, spatial layout, and interactive 3D environments for kids and parents.</p>
-                <span class="card-cta">Explore OurKidCraft ↗</span>
-              </a>
-              <a class="card card-link" href="https://michael-griffinkelly.squarespace.com/lumba-inc-desert-tycoon/game-level-screens" target="_blank" rel="noopener">
-                <div class="card-media">
-                  <img src="/images/games/desert-tycoon-city.jpg" width="1280" height="961" alt="Desert Tycoon isometric mobile city-building game screen showing waterfront towers, stadium, airport runway, task indicators, and resource HUD" loading="lazy" decoding="async">
+                <div class="card-actions">
+                  <a class="card-cta" href="https://ourkidcraft.com/" target="_blank" rel="noopener">Explore OurKidCraft ↗</a>
+                  <a class="card-cta subtle" href="https://ourkidcraft.com/demo" target="_blank" rel="noopener">Play demo ↗</a>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-media card-video">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/25Gb2SJm0yg?start=360" title="Desert Tycoon (Lumba, Inc.) isometric mobile gameplay" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
                 <span class="meta">2012 · Cocos2d · Objective-C/C++ · Protobuf</span>
                 <h3>Desert Tycoon</h3>
-                <p>Built the initial 0→1 iOS prototype and core simulation loop in Cocos2d—tile-map building placement and collision, a data-driven entity state and task-transition system (costs, timers, rewards), and a Protocol Buffers / Python backend to sync assets and game definitions dynamically. The 2012 app is long retired; link shows the level-screen archive from art director Michael Griffin Kelly.</p>
-                <span class="card-cta">View level screens ↗</span>
-              </a>
+                <p>Built the initial 0→1 iOS prototype and core simulation loop in Cocos2d—tile-map building placement and collision, a data-driven entity state and task-transition system (costs, timers, rewards), and a Protocol Buffers / Python backend to sync assets and game definitions dynamically. The 2012 app is long retired; clip shows archived gameplay alongside the level-screen archive from art director Michael Griffin Kelly.</p>
+                <div class="card-actions">
+                  <a class="card-cta" href="https://michael-griffinkelly.squarespace.com/lumba-inc-desert-tycoon/game-level-screens" target="_blank" rel="noopener">Level screens ↗</a>
+                  <a class="card-cta subtle" href="https://www.youtube.com/watch?v=25Gb2SJm0yg&amp;t=360s" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+                </div>
+              </article>
             </div>
           </div>
         </div>
