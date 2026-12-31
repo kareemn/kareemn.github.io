@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EzDubs: Real-Time Speech-to-Speech Translation | Kareem Nassar</title>
+  <meta name="description" content="EzDubs technical overview by co-founder and CTO Kareem Nassar: real-time voice-preserving speech-to-speech translation across 30+ languages, low-latency GPU inference, wearable UX, and acquisition by Cisco.">
+  <meta name="author" content="Kareem Nassar">
+  <link rel="canonical" href="https://kareem.me/work/ezdubs/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://kareem.me/work/ezdubs/">
+  <meta property="og:site_name" content="Kareem Nassar">
+  <meta property="og:title" content="EzDubs: Real-Time Speech-to-Speech Translation | Kareem Nassar">
+  <meta property="og:description" content="Building real-time voice-preserving speech translation for live calls, messaging, and wearables. Co-founded by Kareem Nassar (CTO) and acquired by Cisco in November 2025.">
+  <meta property="og:image" content="https://kareem.me/images/og-signal-field.png">
+  <meta property="og:image:secure_url" content="https://kareem.me/images/og-signal-field.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EzDubs real-time speech-to-speech translation by Kareem Nassar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EzDubs: Real-Time Speech-to-Speech Translation | Kareem Nassar">
+  <meta name="twitter:description" content="Real-time voice-preserving speech translation for live conversations. Co-founder &amp; CTO Kareem Nassar; acquired by Cisco.">
+  <meta name="twitter:image" content="https://kareem.me/images/og-signal-field.png">
+  <meta name="twitter:creator" content="@kimocode">
+  <link rel="stylesheet" href="/stylesheets/editorial.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://kareem.me/work/ezdubs/#article",
+        "headline": "EzDubs: Real-Time Speech-to-Speech Translation",
+        "description": "Engineering architecture, latency trade-offs, and product work behind EzDubs, a YC-backed real-time speech translation startup co-founded by Kareem Nassar and acquired by Cisco in November 2025.",
+        "url": "https://kareem.me/work/ezdubs/",
+        "image": "https://kareem.me/images/og-signal-field.png",
+        "dateModified": "2026-12-31",
+        "author": {
+          "@type": "Person",
+          "@id": "https://kareem.me/#person",
+          "name": "Kareem Nassar",
+          "url": "https://kareem.me/"
+        },
+        "about": [
+          "Real-time speech-to-speech translation",
+          "Voice-preserving speech synthesis",
+          "Low-latency GPU inference",
+          "Streaming automatic speech recognition"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kareem.me/" },
+          { "@type": "ListItem", "position": 2, "name": "Selected Work", "item": "https://kareem.me/#work" },
+          { "@type": "ListItem", "position": 3, "name": "EzDubs", "item": "https://kareem.me/work/ezdubs/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="mark" href="/">Kareem Nassar</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/work/ezdubs/" aria-current="page">EzDubs</a>
+        <a href="/work/speech-ai/">Speech AI</a>
+        <a href="/work/agents/">Agents</a>
+        <a href="/research/">Research</a>
+        <a href="/about/">About</a>
+        <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/#work">Work</a>
+        <span aria-hidden="true">/</span>
+        <span>EzDubs</span>
+      </nav>
+
+      <section class="hero">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Co-Founder &amp; CTO · 2023–2025 · Acquired by Cisco</p>
+        <h1>EzDubs</h1>
+        <p class="dek">Real-time speech-to-speech translation designed to disappear into live conversation—preserving each speaker’s voice and emotional tone across phone calls, voice messages, meetings, and wearables.</p>
+        <div class="pill-row" aria-label="Technical scope">
+          <span class="pill accent">Acquired by Cisco (Nov 2025)</span>
+          <span class="pill">Speech-to-Speech</span>
+          <span class="pill">Voice Preservation</span>
+          <span class="pill">Streaming GPU Inference</span>
+          <span class="pill">30+ Languages</span>
+          <span class="pill">Mobile · Calls · Wearables</span>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Context &amp; Outcome</p>
+          <div class="section-body">
+            <h2>Zero-to-one speech translation, acquired by Cisco</h2>
+            <p>EzDubs was a Y Combinator-backed startup that I co-founded alongside Padmanabhan Krishnamurthy and Amrutavarsh Kinagi. As Co-Founder and CTO, I worked across the full technical stack—speech and translation model pipelines, low-latency GPU serving, real-time telephony and media transport, and end-user product surfaces.</p>
+            <p>In November 2025, <a href="https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/ezdubs/index.html" target="_blank" rel="noopener">Cisco completed the acquisition of EzDubs</a> to bring real-time, voice-preserving translation across 30+ languages into Cisco Collaboration and Webex. For me it was a full-circle moment: before EzDubs, I had led Cisco’s Speech AI group following the acquisition of Voicea.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Engineering Problems</p>
+          <div class="section-body">
+            <h2>Why live speech translation is a systems problem, not just a model problem</h2>
+            <p>Offline dubbing lets you wait for a full sentence, re-read context, and spend seconds rendering audio. Live two-way conversation breaks immediately if you do that. Every hundred milliseconds of delay changes how people interrupt, pause, and trust each other.</p>
+            <ul class="prose-list">
+              <li><strong>End-to-end streaming latency budget:</strong> Chaining voice activity detection, streaming ASR, incremental machine translation, and voice-cloning speech synthesis requires overlapping computation at every stage rather than waiting for full-utterance boundaries.</li>
+              <li><strong>Cross-lingual reordering trade-offs:</strong> Languages with different word orders force a continuous trade-off between emitting early (risking mistranslation or revision flicker) and waiting for syntactic closure (adding conversational lag).</li>
+              <li><strong>Preserving speaker identity and prosody:</strong> Translation feels robotic when a generic voice speaks for everyone. Maintaining recognizable timbre, pacing, and emotional inflection across languages makes multi-speaker calls usable without constant speaker confusion.</li>
+              <li><strong>Real-world telephony and acoustic conditions:</strong> Real phone calls and in-person wearable audio involve narrow-band codecs, echo, background noise, overlapping speech, and packet jitter—conditions where benchmark-only pipelines degrade sharply.</li>
+              <li><strong>Full-stack product surfaces:</strong> Delivering the pipeline across live phone calls, voice messaging, browser meetings, and hands-free wearables (including Ray-Ban Meta glasses) meant aligning client audio capture, echo handling, and server GPU scheduling end to end.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Demos</p>
+          <div class="section-body">
+            <h2>Live product demonstrations</h2>
+            <p>Public recordings showing the real-time translation experience across phone calls, live voice, and wearable audio.</p>
+            <div class="media-grid">
+              <div class="media-card">
+                <div class="video-frame">
+                  <video controls preload="none" poster="/videos/ezdubs-rayban-meta-poster.jpg">
+                    <source src="/videos/ezdubs-rayban-meta.mp4" type="video/mp4">
+                    Your browser does not support video.
+                  </video>
+                </div>
+                <span class="media-label">Ray-Ban Meta · Wearable real-time translation UX</span>
+              </div>
+              <div class="media-card">
+                <div class="video-frame">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/n4rgnOnep-g" title="Calling a Russian hotel using EzDubs real-time speech translation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <span class="media-label">Live phone call translation demo</span>
+              </div>
+              <div class="media-card">
+                <div class="video-frame">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/XhVVeaWga6k" title="EzDubs live voice translation product demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <span class="media-label">Live voice product demo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">References &amp; Related</p>
+          <div class="section-body">
+            <h2>Independent record and connected work</h2>
+            <ul class="record-list">
+              <li>
+                <span class="record-tag">Official Announcement</span>
+                <div class="record-main">
+                  <a href="https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/ezdubs/index.html" target="_blank" rel="noopener">Cisco completes EzDubs acquisition</a>
+                  <span class="record-sub">Cisco Corporate Development · November 2025</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">Related Work</span>
+                <div class="record-main">
+                  <a href="/work/speech-ai/">Production Speech AI, ASR &amp; Real-Time Audio Systems</a>
+                  <span class="record-sub">Earlier speech recognition, wake-word, speaker attribution, and audio systems at Voicea and Cisco.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">Research Note</span>
+                <div class="record-main">
+                  <a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a>
+                  <span class="record-sub">Mental model for spectrograms, time-frequency grids, and sequence modeling in speech recognition.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-end" aria-label="Site footer">
+      <div class="footer-brand">
+        <span>© 2026 Kareem Nassar</span>
+        <span>AI engineer · technical founder · multimodal &amp; speech AI</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <h2 class="footer-heading">Work</h2>
+          <a href="/work/ezdubs/">EzDubs</a>
+          <a href="/work/speech-ai/">Speech AI</a>
+          <a href="/work/agents/">AI Agents &amp; Evals</a>
+          <a href="/#work">All Selected Work</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Writing</h2>
+          <a href="/research/">Research Index</a>
+          <a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a>
+          <a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a>
+          <a href="/research/flys-trick.html">The Fly’s Trick</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Profiles</h2>
+          <a href="/about/">About Kareem</a>
+          <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+          <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+        </div>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

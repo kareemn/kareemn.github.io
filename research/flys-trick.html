@@ -3,13 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>The Fly's Trick: Sparse Expansion as a Learning Prior - Kareem Nassar</title>
-    <meta name="description" content="A small MNIST experiment inspired by the fly olfactory system: sparse random expansion, top-k tags, and a local readout." />
+    <title>The Fly's Trick: Sparse Expansion as a Learning Prior — Kareem Nassar</title>
+    <meta name="description" content="A small MNIST experiment by Kareem Nassar inspired by the fly olfactory system: sparse random expansion, top-k tags, and a local readout." />
+    <meta name="author" content="Kareem Nassar" />
+    <link rel="canonical" href="https://kareem.me/research/flys-trick.html" />
     <meta property="og:title" content="The Fly's Trick: Sparse Expansion as a Learning Prior" />
     <meta property="og:description" content="Pixels, sparse random expansion, top-k tags, and a local readout. A public MNIST toy inspired by the fly olfactory system." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://kareem.me/research/flys-trick.html" />
     <meta property="og:site_name" content="Kareem Nassar" />
+    <meta property="article:published_time" content="2026-07-01" />
     <meta property="og:image" content="https://kareem.me/images/og-flys-trick.png" />
     <meta property="og:image:secure_url" content="https://kareem.me/images/og-flys-trick.png" />
     <meta property="og:image:type" content="image/png" />
@@ -38,6 +41,39 @@
     </script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
     <link rel="stylesheet" href="research.css?v=12" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://kareem.me/research/flys-trick.html#article",
+          "headline": "The Fly's Trick: Sparse Expansion as a Learning Prior",
+          "description": "A small MNIST experiment inspired by the fly olfactory system: sparse random expansion, top-k tags, and a local readout.",
+          "url": "https://kareem.me/research/flys-trick.html",
+          "mainEntityOfPage": "https://kareem.me/research/flys-trick.html",
+          "image": "https://kareem.me/images/og-flys-trick.png",
+          "datePublished": "2026-07-01",
+          "author": {
+            "@type": "Person",
+            "@id": "https://kareem.me/#person",
+            "name": "Kareem Nassar",
+            "url": "https://kareem.me/"
+          },
+          "publisher": { "@id": "https://kareem.me/#person" },
+          "keywords": ["sparse learning", "fly olfactory system", "local plasticity", "MNIST", "neural assemblies"]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kareem.me/" },
+            { "@type": "ListItem", "position": 2, "name": "Research", "item": "https://kareem.me/research/" },
+            { "@type": "ListItem", "position": 3, "name": "The Fly's Trick", "item": "https://kareem.me/research/flys-trick.html" }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div class="wrapper">
@@ -46,8 +82,8 @@
         <nav aria-label="Primary">
           <a class="nav-link" href="../">Home</a>
           <a class="nav-link" href="./">Research</a>
+          <a class="nav-link" href="../about/">About</a>
           <a class="nav-link" href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
-          <a class="nav-link" href="https://candor.sh/" rel="noopener" target="_blank">Candor</a>
         </nav>
       </header>
 

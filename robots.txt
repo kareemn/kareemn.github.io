@@ -1,0 +1,47 @@
+# robots.txt for https://kareem.me/
+# Allow traditional search engines, AI search engines, and discovery crawlers.
+
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /bootstrap/
+Disallow: /research/ai-agents-diagrams.source.html
+
+# Explicitly allow major search and AI discovery crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://kareem.me/sitemap.xml

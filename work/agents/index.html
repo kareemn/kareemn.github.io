@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Agents, Evaluation, Oversight Protocols &amp; RL | Kareem Nassar</title>
+  <meta name="description" content="AI agent engineering and research by Kareem Nassar: IETF TRAIL agent oversight protocol, multi-agent safety and evaluation, human feedback loops (Candor), reinforcement learning rollouts, and coding-agent developer infrastructure.">
+  <meta name="author" content="Kareem Nassar">
+  <link rel="canonical" href="https://kareem.me/work/agents/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://kareem.me/work/agents/">
+  <meta property="og:site_name" content="Kareem Nassar">
+  <meta property="og:title" content="AI Agents, Evaluation, Oversight Protocols &amp; RL | Kareem Nassar">
+  <meta property="og:description" content="System safeguards for multi-agent workflows, IETF TRAIL protocol, human feedback loops (Candor), simulation and RL rollouts, and shared human+agent developer tooling.">
+  <meta property="og:image" content="https://kareem.me/images/og-no-traitor-required-v1.png">
+  <meta property="og:image:secure_url" content="https://kareem.me/images/og-no-traitor-required-v1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI agents, oversight protocols, and evaluation infrastructure by Kareem Nassar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Agents, Evaluation, Oversight Protocols &amp; RL | Kareem Nassar">
+  <meta name="twitter:description" content="IETF TRAIL oversight protocol, multi-agent alignment, Candor human feedback, RL simulation rollouts, and agent developer tooling.">
+  <meta name="twitter:image" content="https://kareem.me/images/og-no-traitor-required-v1.png">
+  <meta name="twitter:creator" content="@kimocode">
+  <link rel="stylesheet" href="/stylesheets/editorial.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://kareem.me/work/agents/#article",
+        "headline": "AI Agents, Evaluation, Oversight Protocols & Human Feedback",
+        "description": "Engineering and research on reliable LLM agents, cryptographic delegation and liveness protocols (IETF TRAIL), human feedback loops (Candor), reinforcement learning, and shared human-agent tooling by Kareem Nassar.",
+        "url": "https://kareem.me/work/agents/",
+        "image": "https://kareem.me/images/og-no-traitor-required-v1.png",
+        "dateModified": "2026-12-31",
+        "author": {
+          "@type": "Person",
+          "@id": "https://kareem.me/#person",
+          "name": "Kareem Nassar",
+          "url": "https://kareem.me/"
+        },
+        "about": [
+          "LLM Agents",
+          "Multi-Agent Oversight Protocols",
+          "AI Evaluation Infrastructure",
+          "Human Feedback Systems",
+          "Reinforcement Learning",
+          "Coding Agent Workflows"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kareem.me/" },
+          { "@type": "ListItem", "position": 2, "name": "Selected Work", "item": "https://kareem.me/#work" },
+          { "@type": "ListItem", "position": 3, "name": "AI Agents & Evals", "item": "https://kareem.me/work/agents/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="mark" href="/">Kareem Nassar</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/work/ezdubs/">EzDubs</a>
+        <a href="/work/speech-ai/">Speech AI</a>
+        <a href="/work/agents/" aria-current="page">Agents</a>
+        <a href="/research/">Research</a>
+        <a href="/about/">About</a>
+        <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/#work">Work</a>
+        <span aria-hidden="true">/</span>
+        <span>AI Agents &amp; Evals</span>
+      </nav>
+
+      <section class="hero">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Current Focus · Protocols · Evals · Human Signal</p>
+        <h1>AI Agents, Evals &amp; Oversight</h1>
+        <p class="dek">Building the infrastructure that makes autonomous agents trustworthy in real workflows—cryptographic delegation and liveness protocols, structured human feedback loops, simulation and RL rollouts, and native human+agent tooling.</p>
+        <div class="pill-row" aria-label="Focus areas">
+          <span class="pill accent">IETF TRAIL Protocol</span>
+          <span class="pill">Multi-Agent Safeguards</span>
+          <span class="pill">Human Feedback (Candor)</span>
+          <span class="pill">Simulation &amp; RL</span>
+          <span class="pill">Coding Agent Infrastructure</span>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Agent Protocols</p>
+          <div class="section-body">
+            <h2>TRAIL: Tamper-evident Records for Agent Interactions and Liveness</h2>
+            <p>When AI agents delegate work across tools, subagents, and organizational boundaries, prompt-level instructions are not an enforcement boundary. Together with Suhas Nandakumar and Cullen Jennings, I authored the IETF Internet-Draft <a href="https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/" target="_blank" rel="noopener">draft-nassar-agentproto-trail (TRAIL)</a> in the <code>agentproto</code> context.</p>
+            <p>TRAIL puts a verifiable enforcement point at the edge: agent calls are signed as COSE Action Records, appended to a tamper-evident trail countersigned by witnesses, and governed by authority rules that can require approval, cap scale, or halt agents whose overseers can no longer reach them. The draft defines bindings for both HTTP and Media over QUIC Transport (MOQT), accompanied by an <a href="https://github.com/kareemn/trail" target="_blank" rel="noopener">interactive animated walkthrough</a>.</p>
+            <p>This protocol work directly extends the systems argument in my research essay <a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a>: why testing individual agents misses emergent swarm behavior, and why signed delegation chains, enforced runtimes, and shared budgets have to live outside model weights.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Human Signal</p>
+          <div class="section-body">
+            <h2>Candor &amp; structured human feedback</h2>
+            <p>Evaluation and post-training live or die on the quality of human signal. <a href="https://candor.sh/" target="_blank" rel="noopener">Candor</a> is a personal project exploring how to gather higher-signal human feedback for products and AI agents—combining ratings, pairwise comparisons, structured interviews, and contextual traces rather than noisy thumbs-up/down clicks.</p>
+            <p>A recurring theme across both my speech systems work and modern LLM evaluation is judge calibration: understanding where automated evaluators agree with human judgment, where simulated environments diverge from real usage, and how to close that gap without overfitting to proxy metrics.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Simulation &amp; RL</p>
+          <div class="section-body">
+            <h2>Agent rollouts, replay, and transfer</h2>
+            <p>Hands-on experiments in reinforcement learning and simulated environments—including Soft Actor-Critic (SAC) replay buffers, agent rollouts, simulator fidelity, and generated-state feedback loops in PyTorch—focused on understanding when simulated experience transfers reliably to real deployment environments.</p>
+            <div class="media-grid single">
+              <div class="media-card">
+                <div class="video-frame">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/bMo1Gg-ymD8" title="RL agent playing Pong with SAC rollouts" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <span class="media-label">SAC · Replay · Rollouts · PyTorch</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Open-Source Tooling</p>
+          <div class="section-body">
+            <h2>Shared human + agent infrastructure</h2>
+            <p>Working daily with coding agents exposes sharp edges in traditional developer tools designed only for human keyboards and screens. Several public repositories explore cleaner primitives for human-and-agent workflows:</p>
+            <div class="card-grid">
+              <a class="card card-link" href="https://github.com/kareemn/amux" target="_blank" rel="noopener">
+                <span class="meta">GitHub · Agent Workflows</span>
+                <h3>amux</h3>
+                <p>Terminal multiplexer with a first-class agent API designed for shared human+agent workflows.</p>
+                <span class="card-cta">View on GitHub ↗</span>
+              </a>
+              <a class="card card-link" href="https://github.com/kareemn/trail" target="_blank" rel="noopener">
+                <span class="meta">GitHub · IETF Draft Companion</span>
+                <h3>trail</h3>
+                <p>Animated walkthrough of <code>draft-nassar-agentproto-trail</code>: agents that keep acting only while overseers can reach them.</p>
+                <span class="card-cta">View on GitHub ↗</span>
+              </a>
+              <a class="card card-link" href="https://github.com/kareemn/moqdesk" target="_blank" rel="noopener">
+                <span class="meta">GitHub · Rust · MOQ</span>
+                <h3>moqdesk</h3>
+                <p>Low-latency remote desktop (VNC replacement) over Media over QUIC, written in Rust.</p>
+                <span class="card-cta">View on GitHub ↗</span>
+              </a>
+              <a class="card card-link" href="https://github.com/kareemn/ai-git-hooks" target="_blank" rel="noopener">
+                <span class="meta">GitHub · Python</span>
+                <h3>ai-git-hooks</h3>
+                <p>Lightweight AI-assisted verification hooks integrated directly into git workflows.</p>
+                <span class="card-cta">View on GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-end" aria-label="Site footer">
+      <div class="footer-brand">
+        <span>© 2026 Kareem Nassar</span>
+        <span>AI engineer · technical founder · multimodal &amp; speech AI</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <h2 class="footer-heading">Work</h2>
+          <a href="/work/ezdubs/">EzDubs</a>
+          <a href="/work/speech-ai/">Speech AI</a>
+          <a href="/work/agents/">AI Agents &amp; Evals</a>
+          <a href="/#work">All Selected Work</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Writing</h2>
+          <a href="/research/">Research Index</a>
+          <a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a>
+          <a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a>
+          <a href="/research/flys-trick.html">The Fly’s Trick</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Profiles</h2>
+          <a href="/about/">About Kareem</a>
+          <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+          <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+        </div>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

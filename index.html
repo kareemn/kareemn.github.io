@@ -3,13 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kareem Nassar — Signal Field</title>
-  <meta name="description" content="Kareem Nassar builds LLM agents, real-time voice systems, evaluation infrastructure, and human feedback loops.">
+  <title>Kareem Nassar | AI Engineer, Technical Founder &amp; Speech AI</title>
+  <meta name="description" content="Kareem Nassar (Kareem Aladdin Nassar) is an AI engineer and technical founder spanning deep learning, real-time speech AI, LLM agents, GPU inference, distributed systems, and zero-to-one products. Co-founder &amp; CTO of EzDubs (acquired by Cisco); ex-Director of AI Engineering at Cisco, Voicea, Poynt, and Google.">
+  <meta name="author" content="Kareem Nassar">
+  <link rel="canonical" href="https://kareem.me/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kareem.me/">
   <meta property="og:site_name" content="Kareem Nassar">
-  <meta property="og:title" content="Kareem Nassar">
-  <meta property="og:description" content="AI systems that listen, learn and improve">
+  <meta property="og:title" content="Kareem Nassar | AI Engineer, Technical Founder &amp; Speech AI">
+  <meta property="og:description" content="AI engineer and technical founder building real-time speech AI, LLM agents, GPU inference, evaluation infrastructure, and zero-to-one products.">
   <meta property="og:image" content="https://kareem.me/images/og-signal-field.png">
   <meta property="og:image:secure_url" content="https://kareem.me/images/og-signal-field.png">
   <meta property="og:image:type" content="image/png">
@@ -17,10 +19,85 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Kareem Nassar. AI systems that listen, learn and improve, illustrated with a generative signal field.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kareem Nassar">
-  <meta name="twitter:description" content="AI systems that listen, learn and improve">
+  <meta name="twitter:title" content="Kareem Nassar | AI Engineer, Technical Founder &amp; Speech AI">
+  <meta name="twitter:description" content="AI engineer &amp; technical founder: EzDubs (acquired by Cisco), Cisco Speech AI (1B+ min/mo), Voicea, Poynt, and Google.">
   <meta name="twitter:image" content="https://kareem.me/images/og-signal-field.png">
   <meta name="twitter:image:alt" content="Kareem Nassar. AI systems that listen, learn and improve, illustrated with a generative signal field.">
+  <meta name="twitter:creator" content="@kimocode">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kareem.me/#website",
+        "url": "https://kareem.me/",
+        "name": "Kareem Nassar",
+        "description": "Personal website, engineering deep dives, and research notes of Kareem Nassar — AI engineer, technical founder, and real-time speech AI builder.",
+        "publisher": { "@id": "https://kareem.me/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://kareem.me/#profilepage",
+        "url": "https://kareem.me/",
+        "name": "Kareem Nassar | AI Engineer, Technical Founder & Speech AI",
+        "dateModified": "2026-12-31",
+        "isPartOf": { "@id": "https://kareem.me/#website" },
+        "mainEntity": { "@id": "https://kareem.me/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kareem.me/#person",
+        "name": "Kareem Nassar",
+        "alternateName": "Kareem Aladdin Nassar",
+        "url": "https://kareem.me/",
+        "image": "https://kareem.me/images/og-signal-field.png",
+        "jobTitle": "AI Engineer & Technical Founder",
+        "description": "Hands-on AI engineer and technical founder (EzDubs, acquired by Cisco; ex-Cisco AI Engineering Director, Voicea, Poynt, Google) spanning deep learning, speech AI, LLM agents, GPU inference, distributed systems, and zero-to-one product development.",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "San Francisco Bay Area, California"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Columbia University",
+            "url": "https://www.columbia.edu/"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "California Polytechnic State University, San Luis Obispo",
+            "url": "https://www.calpoly.edu/"
+          }
+        ],
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Deep Learning",
+          "Automatic Speech Recognition",
+          "Real-Time Speech Translation",
+          "Speech Synthesis",
+          "Machine Translation",
+          "LLM Agents",
+          "Reinforcement Learning",
+          "AI Evaluation Infrastructure",
+          "Human Feedback Systems",
+          "Multimodal AI",
+          "GPU Inference",
+          "Distributed Systems",
+          "Real-Time Communications",
+          "Android OS Engineering",
+          "Full-Stack Product Development"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/kareemnassar/",
+          "https://github.com/kareemn",
+          "https://x.com/kimocode",
+          "https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/"
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     :root{--bg:#07090d;--fg:#f2efe8;--muted:#8f96a3;--blue:#4c78ff;--lime:#b7ff52;--coral:#ff725e;--line:#202632}
     *{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;color:var(--fg);background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}
@@ -41,25 +118,26 @@
     .reader-docked .signal{left:50%;top:max(18px,env(safe-area-inset-top));translate:-50% 0}
     @media(max-width:720px){.reader-docked .signal{left:50%;top:max(14px,env(safe-area-inset-top));translate:-50% 0;width:min(330px,calc(100vw - 28px))}}
     @media(prefers-reduced-motion:reduce){.dot{animation:none}.signal,.voice-hud{transition:none}}
-    .site-end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:start}.footer-brand{display:grid;gap:14px;line-height:1.6}.footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;font:inherit}.footer-group{display:flex;flex-direction:column;align-items:flex-start;min-width:0}.footer-heading{margin:0 0 12px;color:#8f96a3;font:inherit}.site-end a{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);line-height:1.5;text-decoration:underline;text-underline-offset:4px}.site-end a:hover{color:var(--fg)}.site-end a:focus-visible{outline:2px solid var(--lime);outline-offset:5px}@media(max-width:720px){.site-end{grid-template-columns:1fr}.footer-links{width:100%}}
+    .site-end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:start}.footer-brand{display:grid;gap:14px;line-height:1.6}.footer-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start;font:inherit}.footer-group{display:flex;flex-direction:column;align-items:flex-start;min-width:0}.footer-heading{margin:0 0 12px;color:#8f96a3;font:inherit}.site-end a{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);line-height:1.5;text-decoration:underline;text-underline-offset:4px}.site-end a:hover{color:var(--fg)}.site-end a:focus-visible{outline:2px solid var(--lime);outline-offset:5px}@media(max-width:720px){.site-end{grid-template-columns:1fr}.footer-links{grid-template-columns:1fr;width:100%}}
+    .now a{color:var(--lime);text-decoration:underline;text-underline-offset:4px}.now a:hover{color:var(--fg)}.project p a{color:var(--lime);text-decoration:underline;text-underline-offset:4px}.project p a:hover{color:var(--fg)}
     .note-featured{grid-column:1/-1}.note-featured h3{max-width:22ch}.note-featured p{max-width:68ch}
   </style>
 </head>
 <body>
   <div class="shell">
-    <header><a class="mark" href="#">Kareem Nassar</a><nav aria-label="Primary"><a href="#work">Work</a><a href="research/">Research</a><a href="#about">About</a><a href="https://x.com/kimocode">X</a><a href="https://github.com/kareemn">GitHub</a><button class="motion" id="motion" aria-pressed="true">Motion: On</button></nav></header>
+    <header><a class="mark" href="/">Kareem Nassar</a><nav aria-label="Primary"><a href="#work">Work</a><a href="research/">Research</a><a href="about/">About</a><a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a><a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a><button class="motion" id="motion" aria-pressed="true">Motion: On</button></nav></header>
     <main id="about">
-      <div class="eyebrow"><span class="dot"></span> AI systems / agents / multimodal</div>
+      <div class="eyebrow"><span class="dot"></span> AI engineer · technical founder · speech &amp; multimodal AI</div>
       <h1>Kareem<br>Nassar</h1>
-      <p class="dek">I build AI products that turn foundation models into reliable systems—LLM agents, real-time voice, evaluation, and human feedback.</p>
-      <div class="capabilities" aria-label="Capabilities"><span>LLM agents</span><span>Evals &amp; RLHF</span><span>Human feedback</span><span>Multimodal AI</span><span>Real-time systems</span></div>
+      <p class="dek">I build AI systems end to end—from training speech and language models to low-latency GPU inference, distributed infrastructure, and zero-to-one products. Co-founder &amp; CTO of EzDubs (acquired by Cisco); previously Director of AI Engineering at Cisco, Principal Engineer at Voicea, and Software Engineer at Google.</p>
+      <div class="capabilities" aria-label="Capabilities"><span>LLM agents</span><span>Speech AI &amp; ASR</span><span>Training &amp; GPU inference</span><span>Evals &amp; human feedback</span><span>Distributed &amp; OS systems</span></div>
       <div class="signal-home">
         <div class="field-index" aria-hidden="true"><span class="field-kicker">Agent loop / field index</span><span class="field-count" id="field-count">00 / 09</span><strong id="field-caption">Selected work</strong><div class="field-flow"><span>LLM agent</span><b>→</b><span>Evaluation</span><b>→</b><span>Human signal</span><b>→</b><span>Improve</span></div><div class="field-rail"></div></div>
         <section class="signal" aria-label="Generative waveform artwork">
           <canvas id="viz"></canvas><div class="centerline"></div><div class="voice-hud"><span>Signal field</span><strong id="voice-caption">Kareem Nassar</strong></div>
         </section>
       </div>
-      <div class="now"><span class="label">Now / 2026</span><p><strong>Multimodal AI systems</strong> — training, inference, and evaluation across language, audio, and vision.</p></div>
+      <div class="now"><span class="label">Now / 2026</span><p><strong>AI agents, multimodal systems &amp; human signal</strong> — oversight protocols (<a href="https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/" target="_blank" rel="noopener">IETF TRAIL</a>), <a href="work/agents/">evaluation &amp; RL</a>, and <a href="about/">full background</a>.</p></div>
     </main>
     <footer><span>San Francisco · California</span><span>Scroll for selected work ↓</span></footer>
   </div>
@@ -68,9 +146,9 @@
       <div class="work-head"><span class="work-kicker">Selected work / research</span><h2>Systems that reason, interact, and improve.</h2></div>
       <div class="project-list">
         <a class="project" href="https://candor.sh/" target="_blank" rel="noopener"><span class="index">01</span><h3>Candor</h3><p>A personal side project exploring human feedback for AI agents—ratings, comparisons, interviews, and structured feedback.</p><span class="arrow">↗</span><span class="meta">2026 · Human signal</span></a>
-        <div class="project"><span class="index">02</span><h3>LLM Agents, Simulation &amp; RL</h3><p>Agent rollouts, simulator fidelity, judge calibration, generated-state feedback loops, and the conditions under which simulated experience transfers.</p><span class="arrow">—</span><span class="meta">Agents · Evals · PyTorch</span></div>
+        <a class="project" href="work/agents/"><span class="index">02</span><h3>LLM Agents, Simulation &amp; RL</h3><p>Agent rollouts, simulator fidelity, judge calibration, IETF TRAIL oversight protocols, and generated-state feedback loops.</p><span class="arrow">↗</span><span class="meta">Agents · Evals · PyTorch</span></a>
         <div class="project-media single"><div class="media-item"><div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/bMo1Gg-ymD8" title="RL agent playing Pong" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><span class="media-label">SAC · Replay · Rollouts</span></div></div>
-        <a class="project" href="https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/ezdubs/index.html" target="_blank" rel="noopener"><span class="index">03</span><h3>EzDubs</h3><p>Real-time speech-to-speech translation designed to disappear into live conversation. Co-founded and acquired by Cisco.</p><span class="arrow">↗</span><span class="meta">Speech · Translation</span></a>
+        <a class="project" href="work/ezdubs/"><span class="index">03</span><h3>EzDubs</h3><p>Real-time speech-to-speech translation across 30+ languages designed to disappear into live conversation. Co-founder &amp; CTO; YC-backed and acquired by Cisco.</p><span class="arrow">↗</span><span class="meta">Speech · Translation · Cisco Exit</span></a>
         <div class="project-media">
           <div class="media-item"><div class="video-frame"><video controls preload="none" poster="videos/ezdubs-rayban-meta-poster.jpg"><source src="videos/ezdubs-rayban-meta.mp4" type="video/mp4">Your browser does not support video.</video></div><span class="media-label">Ray-Ban Meta · Wearable UX</span></div>
           <div class="media-item"><div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/n4rgnOnep-g" title="EzDubs real-time translation demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><span class="media-label">Real-time translation demo</span></div>
@@ -78,9 +156,9 @@
         </div>
         <a class="project" href="https://github.com/kareemn/rover" target="_blank" rel="noopener"><span class="index">04</span><h3>Rover</h3><p>A real-time music visualizer that maps audio frequency features into a temporally smoothed walk through a generative latent space.</p><span class="arrow">↗</span><span class="meta">Rust · Audio · GAN</span></a>
         <div class="project-media single"><div class="media-item"><div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/a9yJmaswq2o" title="Rover GAN music visualizer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><span class="media-label">Music visualization · Latent exploration</span></div></div>
-        <div class="project"><span class="index">05</span><h3>Neural Noise Suppression</h3><p>A learned spectral mask for suppressing non-speech noise and improving intelligibility in everyday home and office environments.</p><span class="arrow">—</span><span class="meta">Speech · VoiceFilter</span></div>
+        <a class="project" href="work/speech-ai/"><span class="index">05</span><h3>Speech AI &amp; Neural Noise Suppression</h3><p>Production real-time ASR scaled to 1B+ minutes/month on Webex, Transformer lattice rescoring, wake words, and learned spectral-mask noise suppression.</p><span class="arrow">↗</span><span class="meta">Speech · ASR · VoiceFilter</span></a>
         <div class="project-media single"><div class="media-item"><div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Mon3kjfvdx0" title="Noise suppression before and after" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><span class="media-label">Before / after demo</span></div></div>
-        <div class="project"><span class="index">06</span><h3>Meeting Voice Assistant</h3><p>Before meeting platforms exposed usable bot or audio APIs, I built the now-common participant-bot pattern for Zoom, Meet, and Webex using containerized adapters and virtual microphone, speaker, webcam, keyboard, and mouse devices. The approach is covered by <a href="https://patents.google.com/patent/US10911718B2/en?inventor=Kareem+Nassar" target="_blank" rel="noopener">US 10,911,718</a>.</p><span class="arrow">—</span><span class="meta">Participant bots · Virtual I/O · Kubernetes</span></div>
+        <div class="project"><span class="index">06</span><h3>Meeting Voice Assistant</h3><p>Before meeting platforms exposed usable bot or audio APIs, I built the now-common participant-bot pattern for Zoom, Meet, and Webex using containerized adapters and virtual microphone, speaker, webcam, keyboard, and mouse devices—covered by <a href="https://patents.google.com/patent/US10911718B2/en?inventor=Kareem+Nassar" target="_blank" rel="noopener">US 10,911,718</a>. Read the <a href="work/speech-ai/">Speech AI architecture overview</a>.</p><span class="arrow">—</span><span class="meta">Participant bots · Virtual I/O · Kubernetes</span></div>
         <div class="project-media single"><div class="media-item"><div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/1FbBXDxFG7g" title="Meeting assistant in Zoom" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><span class="media-label">Zoom participant-bot demo</span></div></div>
         <div class="project"><span class="index">07</span><h3>Poynt OS &amp; Platform</h3><p>Android OS, kernel and HAL integration, OTA infrastructure, app distribution, and security work for real payment hardware.</p><span class="arrow">—</span><span class="meta">Android OS · OTA · Hardware</span></div>
         <div class="project-media single"><div class="media-item"><div class="video-frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/7pg6mZ9HXU4" title="Poynt operating system fleet update demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><span class="media-label">Fleet-wide OS/app update test</span></div></div>
@@ -91,10 +169,11 @@
         <a class="note" href="research/flys-trick.html"><span class="meta">Research note · Sparse learning</span><h3>The Fly’s Trick</h3><p>A small MNIST experiment exploring sparse expansion as a learning prior, inspired by the fly olfactory system.</p></a>
       </div>
       <footer class="site-end" aria-label="Site footer">
-        <div class="footer-brand"><span>© 2026 Kareem Nassar</span><span>LLM agents · multimodal AI · human signal</span></div>
+        <div class="footer-brand"><span>© 2026 Kareem Nassar</span><span>AI engineer · technical founder · speech &amp; multimodal AI</span></div>
         <nav class="footer-links" aria-label="Footer navigation">
-          <div class="footer-group"><h2 class="footer-heading">Explore</h2><a href="#work">Selected work</a><a href="/research/">Research</a><a href="#about">About Kareem</a><a href="/smalltalk/">Smalltalk FAQ</a></div>
-          <div class="footer-group"><h2 class="footer-heading">Research notes</h2><a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a><a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a><a href="/research/flys-trick.html">The Fly’s Trick</a></div>
+          <div class="footer-group"><h2 class="footer-heading">Work</h2><a href="/work/ezdubs/">EzDubs (Acquired by Cisco)</a><a href="/work/speech-ai/">Speech AI &amp; Audio</a><a href="/work/agents/">AI Agents &amp; Evals</a><a href="/about/">About Kareem</a></div>
+          <div class="footer-group"><h2 class="footer-heading">Research notes</h2><a href="/research/">All Research &amp; Papers</a><a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a><a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a><a href="/research/flys-trick.html">The Fly’s Trick</a></div>
+          <div class="footer-group"><h2 class="footer-heading">Profiles</h2><a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a><a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a><a href="/smalltalk/">Smalltalk FAQ</a></div>
         </nav>
       </footer>
     </div>

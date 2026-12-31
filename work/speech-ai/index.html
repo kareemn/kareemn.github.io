@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speech AI, ASR &amp; Real-Time Audio Systems | Kareem Nassar</title>
+  <meta name="description" content="Production Speech AI and real-time audio systems built by Kareem Nassar across Cisco (1B+ min/month Webex ASR), Voicea, EzDubs, and Google: streaming ASR, Transformer decoding, speaker attribution, wake words, noise suppression, and Kubernetes participant bots.">
+  <meta name="author" content="Kareem Nassar">
+  <link rel="canonical" href="https://kareem.me/work/speech-ai/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://kareem.me/work/speech-ai/">
+  <meta property="og:site_name" content="Kareem Nassar">
+  <meta property="og:title" content="Speech AI, ASR &amp; Real-Time Audio Systems | Kareem Nassar">
+  <meta property="og:description" content="Training and deploying speech recognition, speaker attribution, keyword spotting, neural noise suppression, and real-time meeting voice systems at scale.">
+  <meta property="og:image" content="https://kareem.me/images/og-signal-field.png">
+  <meta property="og:image:secure_url" content="https://kareem.me/images/og-signal-field.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Speech AI and real-time audio systems by Kareem Nassar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Speech AI, ASR &amp; Real-Time Audio Systems | Kareem Nassar">
+  <meta name="twitter:description" content="Production ASR (1B+ min/month on Webex), Transformer lattice rescoring, wake-word detection, noise suppression, and virtual I/O meeting bots.">
+  <meta name="twitter:image" content="https://kareem.me/images/og-signal-field.png">
+  <meta name="twitter:creator" content="@kimocode">
+  <link rel="stylesheet" href="/stylesheets/editorial.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://kareem.me/work/speech-ai/#article",
+        "headline": "Speech AI, ASR & Real-Time Audio Systems",
+        "description": "Production speech recognition, decoding, wake-word detection, speaker attribution, neural noise suppression, and containerized participant-bot systems built by Kareem Nassar across Voicea, Cisco, EzDubs, and Google.",
+        "url": "https://kareem.me/work/speech-ai/",
+        "image": "https://kareem.me/images/og-signal-field.png",
+        "dateModified": "2026-12-31",
+        "author": {
+          "@type": "Person",
+          "@id": "https://kareem.me/#person",
+          "name": "Kareem Nassar",
+          "url": "https://kareem.me/"
+        },
+        "about": [
+          "Automatic Speech Recognition",
+          "Transformer Language Model Rescoring",
+          "Keyword Spotting",
+          "Speaker Attribution",
+          "Neural Noise Suppression",
+          "Real-Time Audio Systems"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kareem.me/" },
+          { "@type": "ListItem", "position": 2, "name": "Selected Work", "item": "https://kareem.me/#work" },
+          { "@type": "ListItem", "position": 3, "name": "Speech AI", "item": "https://kareem.me/work/speech-ai/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="mark" href="/">Kareem Nassar</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/work/ezdubs/">EzDubs</a>
+        <a href="/work/speech-ai/" aria-current="page">Speech AI</a>
+        <a href="/work/agents/">Agents</a>
+        <a href="/research/">Research</a>
+        <a href="/about/">About</a>
+        <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/#work">Work</a>
+        <span aria-hidden="true">/</span>
+        <span>Speech AI</span>
+      </nav>
+
+      <section class="hero">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Production ML · Audio Systems · 2017–2025</p>
+        <h1>Speech AI &amp; Real-Time Audio</h1>
+        <p class="dek">Training, decoding, and serving production speech models—from narrow-band wake-word detection and Kubernetes participant bots at Voicea, to scaling Webex real-time ASR past 1B+ minutes per month at Cisco, to live speech-to-speech translation at EzDubs.</p>
+        <div class="pill-row" aria-label="Technical areas">
+          <span class="pill accent">1B+ Min/Month ASR</span>
+          <span class="pill">Streaming Decoding</span>
+          <span class="pill">Wake Words &amp; Diarization</span>
+          <span class="pill">Noise Suppression</span>
+          <span class="pill">Virtual I/O Kernel Drivers</span>
+          <span class="pill">PyTorch · C++ · Rust · K8s</span>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">ASR at Scale</p>
+          <div class="section-body">
+            <h2>Conversational speech recognition &amp; Transformer decoding</h2>
+            <p>At Voicea (2017–2019, acquired by Cisco) and then as Senior Technical Leader and Director of Engineering for Artificial Intelligence at Cisco (2019–2023), I worked on deep learning speech recognition models and the real-time serving infrastructure behind Webex meeting transcription—scaling production speech recognition to <strong>1B+ minutes per month</strong>.</p>
+            <p>Conversational enterprise meetings are much harder than read speech: overlapping talkers, domain jargon, accents, packet loss, and strict streaming latency constraints. In <a href="https://arxiv.org/abs/2001.01140" target="_blank" rel="noopener">Transformer-based Language Modeling and Decoding for Conversational Speech Recognition (arXiv:2001.01140)</a>, I explored integrating Transformer language models into weighted finite-state transducer (WFST) lattice rescoring so neural language context improves recognition accuracy without breaking practical decoding speed.</p>
+            <p>For low-power and telephony-grade audio, our team also published <a href="https://arxiv.org/abs/1711.08058" target="_blank" rel="noopener">Multiple-Instance, Cascaded Classification for Keyword Spotting in Narrow-Band Audio (arXiv:1711.08058)</a>, alongside production “Okay EVA” wake-word detection and speaker-to-audio attribution covered by <a href="https://patents.google.com/patent/US12165653B2/en" target="_blank" rel="noopener">US Patent 12,165,653</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Systems Architecture</p>
+          <div class="section-body">
+            <h2>Meeting voice assistant &amp; containerized virtual I/O</h2>
+            <p>Before video conferencing platforms exposed usable bot or raw audio APIs, getting a voice assistant into live Zoom, Google Meet, and Webex calls required solving a systems problem below the application layer.</p>
+            <p>I built the now-common participant-bot pattern using containerized adapters running on Kubernetes, backed by virtual microphone, speaker, webcam, keyboard, and mouse devices at the kernel driver layer. When a participant said “Okay EVA, file a ticket…” the bot detected the wake word and intent in real time, animated in the video feed, and captured structured action items. The architecture is covered by <a href="https://patents.google.com/patent/US10911718B2/en" target="_blank" rel="noopener">US Patent 10,911,718</a>.</p>
+            <div class="media-grid single">
+              <div class="media-card">
+                <div class="video-frame">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/1FbBXDxFG7g" title="Meeting voice assistant participant-bot demo in Zoom" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <span class="media-label">Zoom participant-bot demo · Virtual I/O · Kubernetes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Audio Processing</p>
+          <div class="section-body">
+            <h2>Neural noise suppression, beamforming &amp; latent audio visualization</h2>
+            <p>Clean speech input is half the battle in production ASR and live translation. I built a learned spectral-mask noise suppression model (VoiceFilter-style) to isolate speech from everyday home and office background noise, and earlier at Google prototyped Chromium OS and ALSA beamforming microphone arrays alongside C++ voice-query intent servers for early Android TV and Google Home hardware.</p>
+            <p>On the creative systems side, <a href="https://github.com/kareemn/rover" target="_blank" rel="noopener">Rover</a> is a real-time Rust music visualizer that maps live audio frequency features into a temporally smoothed walk through a generative GAN latent space.</p>
+            <div class="media-grid">
+              <div class="media-card">
+                <div class="video-frame">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Mon3kjfvdx0" title="Neural noise suppression before and after demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <span class="media-label">Neural noise suppression · Before / after demo</span>
+              </div>
+              <div class="media-card">
+                <div class="video-frame">
+                  <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/a9yJmaswq2o" title="Rover real-time Rust GAN music visualizer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <span class="media-label">Rover · Rust · Audio-driven GAN latent walk</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-grid">
+          <p class="section-kicker">Papers, Patents &amp; Next</p>
+          <div class="section-body">
+            <h2>Primary artifacts</h2>
+            <ul class="record-list">
+              <li>
+                <span class="record-tag">Case Study</span>
+                <div class="record-main">
+                  <a href="/work/ezdubs/">EzDubs — Real-Time Speech-to-Speech Translation</a>
+                  <span class="record-sub">Voice-preserving live translation across 30+ languages, acquired by Cisco (Nov 2025).</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">arXiv · 2020</span>
+                <div class="record-main">
+                  <a href="https://arxiv.org/abs/2001.01140" target="_blank" rel="noopener">Transformer-based Language Modeling and Decoding for Conversational Speech Recognition</a>
+                  <span class="record-sub">Kareem Nassar · WFST lattice rescoring with Transformer LMs.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">arXiv · 2017</span>
+                <div class="record-main">
+                  <a href="https://arxiv.org/abs/1711.08058" target="_blank" rel="noopener">Multiple-Instance, Cascaded Classification for Keyword Spotting in Narrow-Band Audio</a>
+                  <span class="record-sub">Ahmad Abdulkader, Kareem Nassar, Mohamed Mahmoud, Daniel Galvez, Chetan Patil.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">Patents</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US10911718B2/en" target="_blank" rel="noopener">US 10,911,718</a> (Interactive Virtual Assistant) &amp; <a href="https://patents.google.com/patent/US12165653B2/en" target="_blank" rel="noopener">US 12,165,653</a> (Matching Speakers to Meeting Audio)
+                  <span class="record-sub">Assigned to Cisco Technology, Inc.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">Research Note</span>
+                <div class="record-main">
+                  <a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a>
+                  <span class="record-sub">Why spectrograms make speech recognition and audio classification intuitive from a vision perspective.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-end" aria-label="Site footer">
+      <div class="footer-brand">
+        <span>© 2026 Kareem Nassar</span>
+        <span>AI engineer · technical founder · multimodal &amp; speech AI</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <h2 class="footer-heading">Work</h2>
+          <a href="/work/ezdubs/">EzDubs</a>
+          <a href="/work/speech-ai/">Speech AI</a>
+          <a href="/work/agents/">AI Agents &amp; Evals</a>
+          <a href="/#work">All Selected Work</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Writing</h2>
+          <a href="/research/">Research Index</a>
+          <a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a>
+          <a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a>
+          <a href="/research/flys-trick.html">The Fly’s Trick</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Profiles</h2>
+          <a href="/about/">About Kareem</a>
+          <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+          <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+        </div>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

@@ -121,6 +121,7 @@ write(legacyPath, `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${esc(title)} - Kareem Nassar</title>
   <meta name="description" content="${esc(subtitle)}" />
+  <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="${articleURL}" />
 ${redirectMetadata}
   <link rel="stylesheet" href="research.css?v=14" />
