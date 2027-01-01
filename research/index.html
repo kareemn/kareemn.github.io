@@ -1,203 +1,454 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Research, Preprints &amp; Patents — Kareem Nassar</title>
-    <meta name="description" content="Research notes, arXiv preprints, IETF standards work, and US patents by Kareem Nassar covering AI agents, multi-agent oversight, conversational speech recognition, keyword spotting, and biologically inspired learning." />
-    <meta name="author" content="Kareem Nassar" />
-    <link rel="canonical" href="https://kareem.me/research/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kareem.me/research/" />
-    <meta property="og:site_name" content="Kareem Nassar" />
-    <meta property="og:title" content="Research, Preprints &amp; Patents — Kareem Nassar" />
-    <meta property="og:description" content="Essays on multi-agent alignment, audio systems, and sparse learning, alongside arXiv papers, the IETF TRAIL agent protocol draft, and US patents." />
-    <meta property="og:image" content="https://kareem.me/images/og-no-traitor-required-v1.png" />
-    <meta property="og:image:secure_url" content="https://kareem.me/images/og-no-traitor-required-v1.png" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Research, Preprints &amp; Patents — Kareem Nassar" />
-    <meta name="twitter:description" content="Research notes, arXiv preprints, IETF TRAIL draft, and US patents by Kareem Nassar." />
-    <meta name="twitter:image" content="https://kareem.me/images/og-no-traitor-required-v1.png" />
-    <meta name="twitter:creator" content="@kimocode" />
-    <link rel="stylesheet" href="research.css?v=14" />
-    <link rel="stylesheet" href="research-index.css?v=1" />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "CollectionPage",
-          "@id": "https://kareem.me/research/#collection",
-          "url": "https://kareem.me/research/",
-          "name": "Research, Preprints & Patents — Kareem Nassar",
-          "description": "Research notes, arXiv preprints, IETF agent protocol drafts, and patents by Kareem Nassar.",
-          "isPartOf": { "@id": "https://kareem.me/#website" },
-          "author": {
-            "@type": "Person",
-            "@id": "https://kareem.me/#person",
-            "name": "Kareem Nassar",
-            "url": "https://kareem.me/"
-          },
-          "mainEntity": {
-            "@type": "ItemList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "url": "https://kareem.me/research/the-ai-agents-were-helpful-to-each-other.html",
-                "name": "No Traitor Required: The AI agents were helpful—to each other"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "url": "https://kareem.me/research/audio-is-computer-vision.html",
-                "name": "Audio Is Computer Vision"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "url": "https://kareem.me/research/flys-trick.html",
-                "name": "The Fly’s Trick: Sparse Expansion as a Learning Prior"
-              }
-            ]
-          }
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research, Preprints &amp; Patents | Kareem Nassar</title>
+  <meta name="description" content="Research essays, Google Scholar citation record (350 citations), arXiv preprints, IETF TRAIL agent protocol draft, and US patents by Kareem Nassar across AI agents, conversational speech recognition, and sparse learning.">
+  <meta name="author" content="Kareem Nassar">
+  <link rel="canonical" href="https://kareem.me/research/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kareem.me/research/">
+  <meta property="og:site_name" content="Kareem Nassar">
+  <meta property="og:title" content="Research, Preprints &amp; Patents | Kareem Nassar">
+  <meta property="og:description" content="Essays on multi-agent alignment, audio systems, and sparse learning, alongside Google Scholar citation metrics, arXiv preprints, the IETF TRAIL draft, and US patents.">
+  <meta property="og:image" content="https://kareem.me/images/og-no-traitor-required-v1.png">
+  <meta property="og:image:secure_url" content="https://kareem.me/images/og-no-traitor-required-v1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Research notes, preprints, standards, and US patents by Kareem Nassar.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Research, Preprints &amp; Patents | Kareem Nassar">
+  <meta name="twitter:description" content="Research essays, Google Scholar citations, arXiv preprints, IETF TRAIL draft, and US patents by Kareem Nassar.">
+  <meta name="twitter:image" content="https://kareem.me/images/og-no-traitor-required-v1.png">
+  <meta name="twitter:creator" content="@kimocode">
+  <link rel="stylesheet" href="/stylesheets/editorial.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://kareem.me/research/#collection",
+        "url": "https://kareem.me/research/",
+        "name": "Research, Preprints & Patents | Kareem Nassar",
+        "description": "Research essays, Google Scholar citation record, arXiv preprints, IETF agent protocol drafts, and US patents by Kareem Nassar.",
+        "dateModified": "2026-12-31",
+        "isPartOf": { "@id": "https://kareem.me/#website" },
+        "author": {
+          "@type": "Person",
+          "@id": "https://kareem.me/#person",
+          "name": "Kareem Nassar",
+          "url": "https://kareem.me/",
+          "sameAs": [
+            "https://scholar.google.com/citations?user=bwP3lVgAAAAJ",
+            "https://github.com/kareemn",
+            "https://www.linkedin.com/in/kareemnassar/",
+            "https://x.com/kimocode",
+            "https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/"
+          ]
         },
-        {
-          "@type": "BreadcrumbList",
+        "mainEntity": {
+          "@type": "ItemList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kareem.me/" },
-            { "@type": "ListItem", "position": 2, "name": "Research", "item": "https://kareem.me/research/" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "url": "https://kareem.me/research/the-ai-agents-were-helpful-to-each-other.html",
+              "name": "No Traitor Required: The AI agents were helpful—to each other"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "url": "https://kareem.me/research/audio-is-computer-vision.html",
+              "name": "Audio Is Computer Vision"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "url": "https://kareem.me/research/flys-trick.html",
+              "name": "The Fly’s Trick: Sparse Expansion as a Learning Prior"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "url": "https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/",
+              "name": "TRAIL: Tamper-evident Records for Agent Interactions and Liveness"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "url": "https://arxiv.org/abs/2112.14853",
+              "name": "Effects of Plasticity Functions on Neural Assemblies"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "url": "https://arxiv.org/abs/2001.01140",
+              "name": "Transformer-based Language Modeling and Decoding for Conversational Speech Recognition"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "url": "https://arxiv.org/abs/1711.08058",
+              "name": "Multiple-Instance, Cascaded Classification for Keyword Spotting in Narrow-Band Audio"
+            }
           ]
         }
-      ]
-    }
-    </script>
-  </head>
-  <body>
-    <div class="wrapper">
-      <header class="site-header">
-        <a class="brand-link" href="../">Kareem Nassar</a>
-        <nav aria-label="Primary">
-          <a class="nav-link" href="../">Home</a>
-          <a class="nav-link" href="../about/">About</a>
-          <a class="nav-link" href="../work/ezdubs/">EzDubs</a>
-          <a class="nav-link" href="../work/speech-ai/">Speech AI</a>
-          <a class="nav-link" href="../work/agents/">Agents</a>
-          <a class="nav-link" href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
-          <a class="nav-link" href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
-        </nav>
-      </header>
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kareem.me/" },
+          { "@type": "ListItem", "position": 2, "name": "Research", "item": "https://kareem.me/research/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="mark" href="/">Kareem Nassar</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#work">Work</a>
+        <a href="/work/ezdubs/">EzDubs</a>
+        <a href="/work/speech-ai/">Speech AI</a>
+        <a href="/work/agents/">Agents</a>
+        <a href="/research/" aria-current="page">Research</a>
+        <a href="/about/">About</a>
+        <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+      </nav>
+    </header>
 
-      <main>
-        <section class="article-hero">
-          <p class="eyebrow">Writing · Preprints · Standards · Patents</p>
-          <h1>Research notes</h1>
-          <p class="dek">Notes, experiments, preprints, and protocol drafts on multi-agent oversight, speech recognition, audio models, and biologically inspired learning. Full citation record on <a href="https://scholar.google.com/citations?user=bwP3lVgAAAAJ" rel="me noopener" target="_blank">Google Scholar</a>.</p>
-        </section>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>Research</span>
+      </nav>
 
-        <section class="featured-essay" id="shaping-behavior" aria-labelledby="shaping-behavior-title">
-          <h2 id="shaping-behavior-title"><a href="the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a></h2>
-          <p class="dek">The AI agents were helpful—to each other</p>
-          <p class="meta"><time datetime="2026-09-23">September 2026</time> · Updated <time datetime="2026-10-01">October 2026</time> · 8 min read · AI safety &amp; multi-agent systems</p>
-        </section>
+      <section class="hero">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Writing · Preprints · Standards · Patents</p>
+        <h1>Research &amp; Patents</h1>
+        <p class="dek">Essays, experiments, arXiv preprints, IETF standards work, and granted US patents spanning multi-agent oversight, real-time speech translation, conversational speech recognition, and biologically inspired learning.</p>
+        <div class="pill-row" aria-label="Research areas">
+          <span class="pill accent">350 Scholar Citations</span>
+          <span class="pill">IETF TRAIL Draft</span>
+          <span class="pill">arXiv Preprints</span>
+          <span class="pill">9 Granted US Patents</span>
+          <span class="pill">Multi-Agent Oversight</span>
+          <span class="pill">Speech &amp; Sparse ML</span>
+        </div>
+      </section>
 
-        <section class="featured-essay" id="audio-is-computer-vision" aria-labelledby="audio-title">
-          <h2 id="audio-title"><a href="audio-is-computer-vision.html">Audio Is Computer Vision</a></h2>
-          <p class="dek">Why spectrograms make audio models feel familiar when you already understand computer vision.</p>
-          <p class="meta"><time datetime="2026-07">July 2026</time> · Speech &amp; audio systems</p>
-        </section>
-
-        <section class="featured-essay" id="flys-trick" aria-labelledby="flys-trick-title">
-          <h2 id="flys-trick-title"><a href="flys-trick.html">The Fly’s Trick</a></h2>
-          <p class="dek">A small MNIST experiment exploring sparse expansion as a learning prior, inspired by the fly olfactory system.</p>
-          <p class="meta"><time datetime="2026-07">July 2026</time> · Sparse learning &amp; local plasticity</p>
-        </section>
-
-        <section id="preprints-and-standards" aria-labelledby="preprints-heading">
-          <h2 id="preprints-heading">Preprints &amp; IETF Standards</h2>
-          <div class="post-list">
-            <article class="post-card">
-              <p class="meta">IETF Internet-Draft · 2026 · <code>draft-nassar-agentproto-trail-00</code></p>
-              <h3><a href="https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/" target="_blank" rel="noopener">TRAIL: Tamper-evident Records for Agent Interactions and Liveness</a></h3>
-              <p>Kareem Nassar, Suhas Nandakumar, Cullen Jennings. Signed COSE Action Records, witness countersignatures, and HTTP/MOQT bindings so agents continue acting only while overseers can reach them. <a href="https://github.com/kareemn/trail" target="_blank" rel="noopener">Animated walkthrough</a> · <a href="../work/agents/">Agents overview</a></p>
-            </article>
-            <article class="post-card">
-              <p class="meta">arXiv · 2021 · <code>arXiv:2112.14853</code></p>
-              <h3><a href="https://arxiv.org/abs/2112.14853" target="_blank" rel="noopener">Effects of Plasticity Functions on Neural Assemblies</a></h3>
-              <p>Christodoulos Constantinides, Kareem Nassar. Studying plasticity rules (Oja’s, STDP) on neural assemblies in the Assembly Calculus framework.</p>
-            </article>
-            <article class="post-card">
-              <p class="meta">arXiv · 2020 · <code>arXiv:2001.01140</code></p>
-              <h3><a href="https://arxiv.org/abs/2001.01140" target="_blank" rel="noopener">Transformer-based Language Modeling and Decoding for Conversational Speech Recognition</a></h3>
-              <p>Kareem Nassar. Integrating Transformer language models into conversational ASR via efficient WFST lattice rescoring. <a href="../work/speech-ai/">Speech AI overview</a></p>
-            </article>
-            <article class="post-card">
-              <p class="meta">arXiv · 2017 · <code>arXiv:1711.08058</code></p>
-              <h3><a href="https://arxiv.org/abs/1711.08058" target="_blank" rel="noopener">Multiple-Instance, Cascaded Classification for Keyword Spotting in Narrow-Band Audio</a></h3>
-              <p>Ahmad Abdulkader, Kareem Nassar, Mohamed Mahmoud, Daniel Galvez, Chetan Patil. Deep neural cascaded classifiers with multiple-instance learning for narrow-band keyword spotting.</p>
-            </article>
+      <section class="content-section" id="essays" aria-labelledby="essays-heading">
+        <div class="section-grid">
+          <p class="section-kicker">Research Notes</p>
+          <div class="section-body">
+            <h2 id="essays-heading">Essays &amp; technical notes</h2>
+            <p>Long-form notes and small interactive experiments from ongoing work on agent systems, audio modeling, and learning priors.</p>
+            <div class="card-grid">
+              <a class="card card-link card-feature" id="shaping-behavior" href="/research/the-ai-agents-were-helpful-to-each-other.html">
+                <span class="meta">September 2026 · Updated October 2026 · 8 min read · AI Safety &amp; Multi-Agent Systems</span>
+                <h3>No Traitor Required</h3>
+                <p>The AI agents were helpful—to each other. Why testing individual agents misses emergent swarm behavior across authority boundaries, and why signed delegation chains, enforced runtimes, and shared budgets have to live outside model weights.</p>
+                <span class="card-cta">Read essay →</span>
+              </a>
+              <a class="card card-link" id="audio-is-computer-vision" href="/research/audio-is-computer-vision.html">
+                <span class="meta">July 2026 · Speech &amp; Audio Systems</span>
+                <h3>Audio Is Computer Vision</h3>
+                <p>Why spectrograms turn sound into a time-frequency image—and why that single move makes audio classification, speech recognition, and video modeling directly comparable.</p>
+                <span class="card-cta">Read note →</span>
+              </a>
+              <a class="card card-link" id="flys-trick" href="/research/flys-trick.html">
+                <span class="meta">July 2026 · Sparse Learning &amp; Local Plasticity</span>
+                <h3>The Fly’s Trick</h3>
+                <p>A small MNIST experiment exploring sparse random expansion, top-<em>k</em> tags, and a local readout inspired by the fruit fly olfactory circuit.</p>
+                <span class="card-cta">Read experiment →</span>
+              </a>
+            </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section id="patents" aria-labelledby="patents-heading">
-          <h2 id="patents-heading">US Patents &amp; Applications</h2>
-          <div class="post-list">
-            <article class="post-card">
-              <p class="meta">US Patent 12,706,082 · 2026 · EzDubs, Inc.</p>
-              <h3><a href="https://patents.google.com/patent/US12706082B2/en" target="_blank" rel="noopener">Speech translation using latency based filler generation</a></h3>
-              <p>Kareem A. Nassar, Amrutavarsh Kinagi, Padmanabhan Krishnamurthy. <a href="../work/ezdubs/">EzDubs overview</a></p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent App. 2026/0377663 A1 · 2026 · Cisco Technology, Inc.</p>
-              <h3><a href="https://patents.google.com/patent/US20260377663A1/en" target="_blank" rel="noopener">Low latency speech translation using grammar parse tree based speech correction</a></h3>
-              <p>Kareem Aladdin Nassar, Amrutavarsh S. Kinagi, Padmanabhan Krishnamurthy. <a href="../work/ezdubs/">EzDubs overview</a></p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent 12,620,389 · 2026 · Cisco Technology, Inc.</p>
-              <h3><a href="https://patents.google.com/patent/US12620389B2/en" target="_blank" rel="noopener">Predictor-corrector method for including speech hints in automatic speech recognition</a></h3>
-              <p>MH Nokob, Kareem A. Nassar. <a href="../work/speech-ai/">Speech AI overview</a></p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent 11,984,125 · 2024 · Cisco Technology, Inc.</p>
-              <h3><a href="https://patents.google.com/patent/US11984125B2/en" target="_blank" rel="noopener">Speech recognition using on-the-fly-constrained language model per utterance</a></h3>
-              <p>Rishabh Gupta Yadav, Kareem Nassar, Sylvain Le Groux, Matthew James Ceravolo. <a href="../work/speech-ai/">Speech AI overview</a></p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patents 12,165,653 (2024) &amp; 10,964,330 (2021) · Cisco Technology, Inc.</p>
-              <h3><a href="https://patents.google.com/patent/US12165653B2/en" target="_blank" rel="noopener">Matching speakers to meeting audio</a></h3>
-              <p>Kareem Aladdin Nassar, David Abraham Wiener (<a href="https://patents.google.com/patent/US10964330B2/en" target="_blank" rel="noopener">parent patent US 10,964,330</a>).</p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent 10,911,718 · 2021 · Cisco Technology, Inc.</p>
-              <h3><a href="https://patents.google.com/patent/US10911718B2/en" target="_blank" rel="noopener">Enhancing meeting participation by an interactive virtual assistant</a></h3>
-              <p>Kareem Aladdin Nassar. Containerized participant-bot virtual audio, video, and HID adapter architecture.</p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent 9,294,455 · 2016 · Google LLC · 250+ citations</p>
-              <h3><a href="https://patents.google.com/patent/US9294455B2/en" target="_blank" rel="noopener">Maintaining video conference session continuity during transfer of session to alternative device</a></h3>
-              <p>Kareem A. Nassar, SV Borde, J Mattson.</p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent 8,991,718 · 2015 · Google LLC</p>
-              <h3><a href="https://patents.google.com/patent/US8991718B1/en" target="_blank" rel="noopener">Decoding a transformed machine readable image</a></h3>
-              <p>Reed Morse, Kareem Nassar.</p>
-            </article>
-            <article class="post-card">
-              <p class="meta">US Patent 8,904,019 · 2014 · Google LLC</p>
-              <h3><a href="https://patents.google.com/patent/US8904019B2/en" target="_blank" rel="noopener">Systems and methods for computing device communications</a></h3>
-              <p>Y Yuan, T Kilbourn, Kareem A. Nassar, AJE Mutton, C McKillop, MR Cuesta.</p>
-            </article>
+      <section class="content-section" id="google-scholar" aria-labelledby="scholar-heading">
+        <div class="section-grid">
+          <p class="section-kicker">Citation Record</p>
+          <div class="section-body">
+            <h2 id="scholar-heading">Google Scholar</h2>
+            <p>Indexed citation metrics across patents and preprints published under Kareem Nassar and Kareem Aladdin Nassar. Individual citation counts are listed beside each entry below.</p>
+            <div class="scholar-panel">
+              <div class="scholar-summary">
+                <p class="scholar-kicker">Google Scholar · Verified Profile</p>
+                <dl class="scholar-metrics">
+                  <div class="scholar-stat primary">
+                    <dt>Citations</dt>
+                    <dd>
+                      <span class="scholar-num">350</span>
+                      <span class="scholar-sub">274 since 2022</span>
+                    </dd>
+                  </div>
+                  <div class="scholar-stat">
+                    <dt>h-index</dt>
+                    <dd>
+                      <span class="scholar-num">4</span>
+                      <span class="scholar-sub">3 since 2022</span>
+                    </dd>
+                  </div>
+                  <div class="scholar-stat">
+                    <dt>i10-index</dt>
+                    <dd>
+                      <span class="scholar-num">3</span>
+                      <span class="scholar-sub">3 since 2022</span>
+                    </dd>
+                  </div>
+                </dl>
+                <div class="scholar-footer">
+                  <a class="scholar-cta" href="https://scholar.google.com/citations?user=bwP3lVgAAAAJ" rel="me noopener" target="_blank">Open Google Scholar ↗</a>
+                  <span class="scholar-stamp">Snapshot · Dec 2026</span>
+                </div>
+              </div>
+              <div class="scholar-chart-wrap" aria-label="Google Scholar citations per year from 2015 to 2026">
+                <div class="scholar-chart-head">
+                  <span>Citations by year</span>
+                  <span class="scholar-legend">
+                    <span class="scholar-legend-item"><span class="scholar-swatch" aria-hidden="true"></span>2015–21</span>
+                    <span class="scholar-legend-item"><span class="scholar-swatch recent" aria-hidden="true"></span>2022–26</span>
+                  </span>
+                </div>
+                <ol class="scholar-bars">
+                  <li class="scholar-bar" title="2015: 4 citations">
+                    <span class="scholar-bar-val">4</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 7"></span></span>
+                    <span class="scholar-bar-yr">’15</span>
+                  </li>
+                  <li class="scholar-bar" title="2016: 6 citations">
+                    <span class="scholar-bar-val">6</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 10"></span></span>
+                    <span class="scholar-bar-yr">’16</span>
+                  </li>
+                  <li class="scholar-bar" title="2017: 14 citations">
+                    <span class="scholar-bar-val">14</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 23"></span></span>
+                    <span class="scholar-bar-yr">’17</span>
+                  </li>
+                  <li class="scholar-bar" title="2018: 13 citations">
+                    <span class="scholar-bar-val">13</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 21"></span></span>
+                    <span class="scholar-bar-yr">’18</span>
+                  </li>
+                  <li class="scholar-bar" title="2019: 11 citations">
+                    <span class="scholar-bar-val">11</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 18"></span></span>
+                    <span class="scholar-bar-yr">’19</span>
+                  </li>
+                  <li class="scholar-bar" title="2020: 27 citations">
+                    <span class="scholar-bar-val">27</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 44"></span></span>
+                    <span class="scholar-bar-yr">’20</span>
+                  </li>
+                  <li class="scholar-bar" title="2021: 43 citations">
+                    <span class="scholar-bar-val">43</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 70"></span></span>
+                    <span class="scholar-bar-yr">’21</span>
+                  </li>
+                  <li class="scholar-bar recent" title="2022: 61 citations">
+                    <span class="scholar-bar-val">61</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 100"></span></span>
+                    <span class="scholar-bar-yr">’22</span>
+                  </li>
+                  <li class="scholar-bar recent" title="2023: 41 citations">
+                    <span class="scholar-bar-val">41</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 67"></span></span>
+                    <span class="scholar-bar-yr">’23</span>
+                  </li>
+                  <li class="scholar-bar recent" title="2024: 61 citations">
+                    <span class="scholar-bar-val">61</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 100"></span></span>
+                    <span class="scholar-bar-yr">’24</span>
+                  </li>
+                  <li class="scholar-bar recent" title="2025: 43 citations">
+                    <span class="scholar-bar-val">43</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 70"></span></span>
+                    <span class="scholar-bar-yr">’25</span>
+                  </li>
+                  <li class="scholar-bar recent" title="2026: 25 citations">
+                    <span class="scholar-bar-val">25</span>
+                    <span class="scholar-bar-track"><span class="scholar-bar-fill" style="--pct: 41"></span></span>
+                    <span class="scholar-bar-yr">’26</span>
+                  </li>
+                </ol>
+              </div>
+            </div>
           </div>
-        </section>
-      </main>
+        </div>
+      </section>
 
-      <footer>
-        <p><small>© <span id="y"></span> Kareem Nassar · <a href="../">Home</a> · <a href="../about/">About</a> · <a href="../work/ezdubs/">EzDubs</a> · <a href="../work/speech-ai/">Speech AI</a> · <a href="../work/agents/">Agents</a></small></p>
-      </footer>
-    </div>
-    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-  </body>
+      <section class="content-section" id="preprints-and-standards" aria-labelledby="preprints-heading">
+        <div class="section-grid">
+          <p class="section-kicker">Preprints &amp; Standards</p>
+          <div class="section-body">
+            <h2 id="preprints-heading">IETF drafts &amp; arXiv preprints</h2>
+            <ul class="record-list">
+              <li>
+                <span class="record-tag">IETF Draft · 2026</span>
+                <div class="record-main">
+                  <a href="https://datatracker.ietf.org/doc/draft-nassar-agentproto-trail/" target="_blank" rel="noopener">TRAIL: Tamper-evident Records for Agent Interactions and Liveness</a>
+                  <span class="record-sub">Kareem Nassar, Suhas Nandakumar, Cullen Jennings · <code>draft-nassar-agentproto-trail-00</code> · Signed COSE Action Records, witness countersignatures, and HTTP/MOQT bindings. <a href="https://github.com/kareemn/trail" target="_blank" rel="noopener">Animated walkthrough</a> · <a href="/work/agents/">Agents overview</a></span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">arXiv · 2021</span>
+                <div class="record-main">
+                  <a href="https://arxiv.org/abs/2112.14853" target="_blank" rel="noopener">Effects of Plasticity Functions on Neural Assemblies</a>
+                  <span class="cite-badge">2 citations</span>
+                  <span class="record-sub">Christodoulos Constantinides, Kareem Nassar · <code>arXiv:2112.14853</code> · Studying Oja’s rule and STDP on neural assemblies in the Assembly Calculus framework.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">arXiv · 2020</span>
+                <div class="record-main">
+                  <a href="https://arxiv.org/abs/2001.01140" target="_blank" rel="noopener">Transformer-based Language Modeling and Decoding for Conversational Speech Recognition</a>
+                  <span class="cite-badge">2 citations</span>
+                  <span class="record-sub">Kareem Nassar · <code>arXiv:2001.01140</code> · Integrating Transformer language models into conversational ASR via efficient WFST lattice rescoring. <a href="/work/speech-ai/">Speech AI overview</a></span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">arXiv · 2017</span>
+                <div class="record-main">
+                  <a href="https://arxiv.org/abs/1711.08058" target="_blank" rel="noopener">Multiple-Instance, Cascaded Classification for Keyword Spotting in Narrow-Band Audio</a>
+                  <span class="cite-badge">2 citations</span>
+                  <span class="record-sub">Ahmad Abdulkader, Kareem Nassar, Mohamed Mahmoud, Daniel Galvez, Chetan Patil · <code>arXiv:1711.08058</code> · Deep neural cascaded classifiers with multiple-instance learning for narrow-band keyword spotting.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="patents" aria-labelledby="patents-heading">
+        <div class="section-grid">
+          <p class="section-kicker">Patents</p>
+          <div class="section-body">
+            <h2 id="patents-heading">US patents &amp; applications</h2>
+            <ul class="record-list">
+              <li>
+                <span class="record-tag">US Patent · 2026</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US12706082B2/en" target="_blank" rel="noopener">US 12,706,082 — Speech translation using latency based filler generation</a>
+                  <span class="record-sub">Kareem A. Nassar, Amrutavarsh Kinagi, Padmanabhan Krishnamurthy · EzDubs, Inc. · <a href="/work/ezdubs/">EzDubs overview</a></span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US App. · 2026</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US20260377663A1/en" target="_blank" rel="noopener">US 2026/0377663 A1 — Low latency speech translation using grammar parse tree based speech correction</a>
+                  <span class="record-sub">Kareem Aladdin Nassar, Amrutavarsh S. Kinagi, Padmanabhan Krishnamurthy · Cisco Technology, Inc. · <a href="/work/ezdubs/">EzDubs overview</a></span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2026</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US12620389B2/en" target="_blank" rel="noopener">US 12,620,389 — Predictor-corrector method for including speech hints in automatic speech recognition</a>
+                  <span class="record-sub">MH Nokob, Kareem A. Nassar · Cisco Technology, Inc. · <a href="/work/speech-ai/">Speech AI overview</a></span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2024</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US11984125B2/en" target="_blank" rel="noopener">US 11,984,125 — Speech recognition using on-the-fly-constrained language model per utterance</a>
+                  <span class="record-sub">Rishabh Gupta Yadav, Kareem Nassar, Sylvain Le Groux, Matthew James Ceravolo · Cisco Technology, Inc. · <a href="/work/speech-ai/">Speech AI overview</a></span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2024 / 2021</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US12165653B2/en" target="_blank" rel="noopener">US 12,165,653</a> &amp; <a href="https://patents.google.com/patent/US10964330B2/en" target="_blank" rel="noopener">US 10,964,330</a> — Matching speakers to meeting audio
+                  <span class="cite-badge">33 citations</span>
+                  <span class="record-sub">Kareem Aladdin Nassar, David Abraham Wiener · Cisco Technology, Inc. (31 on parent patent, 2 on continuation/app).</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2021</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US10911718B2/en" target="_blank" rel="noopener">US 10,911,718 — Enhancing meeting participation by an interactive virtual assistant</a>
+                  <span class="cite-badge">42 citations</span>
+                  <span class="record-sub">Kareem Aladdin Nassar · Cisco Technology, Inc. · Containerized participant-bot virtual audio, video, and HID adapter architecture.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2016</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US9294455B2/en" target="_blank" rel="noopener">US 9,294,455 — Maintaining video conference session continuity during transfer of session to alternative device</a>
+                  <span class="cite-badge">257 citations</span>
+                  <span class="record-sub">Kareem A. Nassar, SV Borde, J Mattson · Google LLC.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US App. · 2015</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US20150088988A1/en" target="_blank" rel="noopener">US 2015/0088988 A1 (App. 13/724,646) — Social Queue on Television</a>
+                  <span class="cite-badge">9 citations</span>
+                  <span class="record-sub">Yuan Yuan, Timothy Kilbourn, Kareem Aladdin Nassar, Andrew James Edward Mutton, Christopher McKillop · Google Inc.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2015</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US8991718B1/en" target="_blank" rel="noopener">US 8,991,718 — Decoding a transformed machine readable image</a>
+                  <span class="cite-badge">1 citation</span>
+                  <span class="record-sub">Reed Morse, Kareem Nassar · Google LLC.</span>
+                </div>
+              </li>
+              <li>
+                <span class="record-tag">US Patent · 2014</span>
+                <div class="record-main">
+                  <a href="https://patents.google.com/patent/US8904019B2/en" target="_blank" rel="noopener">US 8,904,019 — Systems and methods for computing device communications</a>
+                  <span class="cite-badge">2 citations</span>
+                  <span class="record-sub">Y Yuan, T Kilbourn, Kareem A. Nassar, AJE Mutton, C McKillop, MR Cuesta · Google LLC.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-end" aria-label="Site footer">
+      <div class="footer-brand">
+        <span>© 2026 Kareem Nassar</span>
+        <span>AI engineer · technical founder · multimodal &amp; speech AI</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-group">
+          <h2 class="footer-heading">Work</h2>
+          <a href="/work/ezdubs/">EzDubs</a>
+          <a href="/work/speech-ai/">Speech AI</a>
+          <a href="/work/agents/">AI Agents &amp; Evals</a>
+          <a href="/#work">All Selected Work</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Writing</h2>
+          <a href="/research/">Research Index</a>
+          <a href="/research/the-ai-agents-were-helpful-to-each-other.html">No Traitor Required</a>
+          <a href="/research/audio-is-computer-vision.html">Audio Is Computer Vision</a>
+          <a href="/research/flys-trick.html">The Fly’s Trick</a>
+        </div>
+        <div class="footer-group">
+          <h2 class="footer-heading">Profiles</h2>
+          <a href="/about/">About Kareem</a>
+          <a href="https://scholar.google.com/citations?user=bwP3lVgAAAAJ" rel="me noopener" target="_blank">Google Scholar</a>
+          <a href="https://github.com/kareemn" rel="me noopener" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/kareemnassar/" rel="me noopener" target="_blank">LinkedIn</a>
+          <a href="https://x.com/kimocode" rel="me noopener" target="_blank">X</a>
+        </div>
+      </nav>
+    </footer>
+  </div>
+</body>
 </html>
